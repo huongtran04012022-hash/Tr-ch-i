@@ -1,0 +1,7 @@
+{
+  "name": "Nghiêng Đầu Tri Thức",
+  "description": "Tạo game Nghiêng Đầu Trả Lời (dùng Camera) từ file Word hoặc văn bản",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
